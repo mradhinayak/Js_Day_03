@@ -53,17 +53,34 @@
 // }
 
 // Solution 5
-const row5 = 5;
+// const row5 = 5;
 
-for(let i = 1; i <= row5; i++) {
+// for(let i = 1; i <= row5; i++) {
+//     let str = ''
+
+//     for(let j = 1; j <= row5; j++) {
+//         if(i === 1 || i === row5 || j === 1 || j === row5) {
+//         str = str + '*'
+//     } else {
+//         str = str + ' '
+//     }
+// }
+//     console.log(str);
+// }
+
+// Solution 6
+const row6 = 10;
+for(let i = 1; i <= 2*row6 - 1; i+=2) {
     let str = ''
+    const currentRow = (i + 1)/2
 
-    for(let j = 1; j <= row5; j++) {
-        if(i === 1 || i === row5 || j === 1 || j === row5) {
-        str = str + '*'
-    } else {
-        str = str + ' '
+    for(let j = 1; j <= row6 + currentRow -1; j++) {
+       if(j <= row6 - currentRow || j > row6 - currentRow + 1 && j < row6 + currentRow -1 && i !== 2*row6 -1) {
+        str += ' '
+       } else {
+            str += '*'
+       }
+        
     }
-}
     console.log(str);
 }

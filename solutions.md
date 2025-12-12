@@ -94,7 +94,21 @@ for(let i = 1; i <= row5; i++) {
 # 6. Print Hollow Pyramid Pattern
 
 ```js
+const row6 = 10;
+for(let i = 1; i <= 2*row6 - 1; i+=2) {
+    let str = ''
+    const currentRow = (i + 1)/2
 
+    for(let j = 1; j <= row6 + currentRow -1; j++) {
+       if(j <= row6 - currentRow || j > row6 - currentRow + 1 && j < row6 + currentRow -1 && i !== 2*row6 -1) {
+        str += ' '
+       } else {
+            str += '*'
+       }
+        
+    }
+    console.log(str);
+}
 ```
 
 # 7. Print Alternating Binary Triangle
