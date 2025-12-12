@@ -69,18 +69,30 @@
 // }
 
 // Solution 6
-const row6 = 10;
-for(let i = 1; i <= 2*row6 - 1; i+=2) {
-    let str = ''
-    const currentRow = (i + 1)/2
+// const row6 = 10;
+// for(let i = 1; i <= 2*row6 - 1; i+=2) {
+//     let str = ''
+//     const currentRow = (i + 1)/2
 
-    for(let j = 1; j <= row6 + currentRow -1; j++) {
-       if(j <= row6 - currentRow || j > row6 - currentRow + 1 && j < row6 + currentRow -1 && i !== 2*row6 -1) {
-        str += ' '
-       } else {
-            str += '*'
-       }
+//     for(let j = 1; j <= row6 + currentRow -1; j++) {
+//        if(j <= row6 - currentRow || j > row6 - currentRow + 1 && j < row6 + currentRow -1 && i !== 2*row6 -1) {
+//         str += ' '
+//        } else {
+//             str += '*'
+//        }
         
+//     }
+//     console.log(str);
+// }
+
+// Solution 7
+const row7 = 10;
+
+for(let i = 1; i <= row7; i++) {
+    let str = ''
+
+    for(let j = 1; j <= i; j++) {
+        str = str + (i % 2 === 1 ? j % 2 : (j + 1) % 2)
     }
     console.log(str);
 }

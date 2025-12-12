@@ -114,5 +114,14 @@ for(let i = 1; i <= 2*row6 - 1; i+=2) {
 # 7. Print Alternating Binary Triangle
 
 ```js
+const row7 = 10;
 
+for(let i = 1; i <= row7; i++) {
+    let str = ''
+
+    for(let j = 1; j <= i; j++) {
+        str = str + (i % 2 === 1 ? j % 2 : (j + 1) % 2)
+    }
+    console.log(str);
+}
 ```
