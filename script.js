@@ -36,18 +36,34 @@
 // }
 
 // Solution 4
-const row4 = 10;
-for(let i = 2*row4 - 1; i >= 1; i-=2) {
-    let str = ''
-    const currentRow = (i + 1)/2
+// const row4 = 10;
+// for(let i = 2*row4 - 1; i >= 1; i-=2) {
+//     let str = ''
+//     const currentRow = (i + 1)/2
 
-    for(let j = 1; j <= row4 + currentRow -1; j++) {
-       if(j <= row4 - currentRow) {
-        str += ' '
-       } else {
-            str += '*'
-       }
+//     for(let j = 1; j <= row4 + currentRow -1; j++) {
+//        if(j <= row4 - currentRow) {
+//         str += ' '
+//        } else {
+//             str += '*'
+//        }
         
+//     }
+//     console.log(str);
+// }
+
+// Solution 5
+const row5 = 5;
+
+for(let i = 1; i <= row5; i++) {
+    let str = ''
+
+    for(let j = 1; j <= row5; j++) {
+        if(i === 1 || i === row5 || j === 1 || j === row5) {
+        str = str + '*'
+    } else {
+        str = str + ' '
     }
+}
     console.log(str);
 }

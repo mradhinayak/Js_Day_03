@@ -75,7 +75,20 @@ for(let i = 2*row4 - 1; i >= 1; i-=2) {
 # 5. Print Hollow Square Pattern
 
 ```js
+const row5 = 5;
 
+for(let i = 1; i <= row5; i++) {
+    let str = ''
+
+    for(let j = 1; j <= row5; j++) {
+        if(i === 1 || i === row5 || j === 1 || j === row5) {
+        str = str + '*'
+    } else {
+        str = str + ' '
+    }
+}
+    console.log(str);
+}
 ```
 
 # 6. Print Hollow Pyramid Pattern
