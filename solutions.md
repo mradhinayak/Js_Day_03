@@ -16,7 +16,14 @@ for(let i = 1; i <= row; i++) {
 # 2. Print Inverted Right-Angled Triangle
 
 ```js
-
+const row2 = 10;
+for(let i = row2; i >= 1; i--) {
+    let str = ''
+    for(let j = i; j >= 1; j--) {
+        str = str + '*'
+    }
+    console.log(str);
+}
 ```
 
 ---
@@ -24,7 +31,21 @@ for(let i = 1; i <= row; i++) {
 # 3. Print Pyramid Pattern
 
 ```js
+const row3 = 10;
+for(let i = 1; i <= 2*row3 - 1; i+=2) {
+    let str = ''
+    const currentRow = (i + 1)/2
 
+    for(let j = 1; j <= row3 + currentRow -1; j++) {
+       if(j <= row3 - currentRow) {
+        str += ' '
+       } else {
+            str += '*'
+       }
+        
+    }
+    console.log(str);
+}
 ```
 
 ---
@@ -32,7 +53,21 @@ for(let i = 1; i <= row; i++) {
 # 4. Print Inverted Pyramid Pattern
 
 ```js
+const row4 = 10;
+for(let i = 2*row4 - 1; i >= 1; i-=2) {
+    let str = ''
+    const currentRow = (i + 1)/2
 
+    for(let j = 1; j <= row4 + currentRow -1; j++) {
+       if(j <= row4 - currentRow) {
+        str += ' '
+       } else {
+            str += '*'
+       }
+        
+    }
+    console.log(str);
+}
 ```
 
 ---

@@ -1,19 +1,53 @@
 // Solution 1
-const row = 10;
-for(let i = 1; i <= row; i++) {
-    let str = ''
-    for(let j = 1; j <= i; j++) {
-        str = str + '*'
-    }
-    console.log(str);
-}
+// const row = 10;
+// for(let i = 1; i <= row; i++) {
+//     let str = ''
+//     for(let j = 1; j <= i; j++) {
+//         str = str + '*'
+//     }
+//     console.log(str);
+// }
 
 // Solution 2
-const row2 = 10;
-for(let i = row2; i >= 1; i--) {
+// const row2 = 10;
+// for(let i = row2; i >= 1; i--) {
+//     let str = ''
+//     for(let j = i; j >= 1; j--) {
+//         str = str + '*'
+//     }
+//     console.log(str);
+// }
+
+// Solution 3
+// const row3 = 10;
+// for(let i = 1; i <= 2*row3 - 1; i+=2) {
+//     let str = ''
+//     const currentRow = (i + 1)/2
+
+//     for(let j = 1; j <= row3 + currentRow -1; j++) {
+//        if(j <= row3 - currentRow) {
+//         str += ' '
+//        } else {
+//             str += '*'
+//        }
+        
+//     }
+//     console.log(str);
+// }
+
+// Solution 4
+const row4 = 10;
+for(let i = 2*row4 - 1; i >= 1; i-=2) {
     let str = ''
-    for(let j = i; j >= 1; j--) {
-        str = str + '*'
+    const currentRow = (i + 1)/2
+
+    for(let j = 1; j <= row4 + currentRow -1; j++) {
+       if(j <= row4 - currentRow) {
+        str += ' '
+       } else {
+            str += '*'
+       }
+        
     }
     console.log(str);
 }
